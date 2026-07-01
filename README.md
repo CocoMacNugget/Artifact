@@ -5,11 +5,11 @@ This is a simple museum library website that presents important historical figur
 
 ## Content
 
-– Nelson Mandela – Photograph
-– Sarah Baartman – Illustration / Portrait
-– Map of Pre-Colonial Africa
-– Traditional Zulu Beadwork
-– Robben Island – Prison Cell (Nelson Mandela’s Cell)
+– Nelson Mandela – Photograph                                                                                    
+– Sarah Baartman – Illustration / Portrait                                                                    
+– Map of Pre-Colonial Africa                                                                              
+– Traditional Zulu Beadwork                                                                 
+– Robben Island – Prison Cell (Nelson Mandela’s Cell)                                                  
 
 ## Technologies Used
 - HTML
