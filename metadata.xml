@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+
+<artifacts>
+
+    <artifact>
+        <name>Nelson Mandela</name>
+        <type>Photo</type>
+    </artifact>
+
+    <artifact>
+        <name>Sarah Baartman</name>
+        <type>Historical Portrait</type>
+    </artifact>
+
+    <artifact>
+        <name>Map of Pre-Colonial Africa</name>
+        <type>Map</type>
+    </artifact>
+
+    <artifact>
+        <name>Traditional Zulu Beadwork</name>
+        <type>Cultural Artifact</type>
+    </artifact>
+
+    <artifact>
+        <name>Robben Island Prison Cell</name>
+        <type>Historical Site</type>
+    </artifact>
+
+</artifacts>
